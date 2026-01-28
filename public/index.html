@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GREEN-API Test</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>GREEN-API Integration</h1>
+        </header>
+
+        <div class="main-content">
+            <div class="controls-panel">
+                <div class="section">
+                    <h3>Authentication</h3>
+                    <div class="input-group">
+                        <label for="idInstance">idInstance</label>
+                        <input type="text" id="idInstance" placeholder="7103123456">
+                    </div>
+                    <div class="input-group">
+                        <label for="apiToken">ApiTokenInstance</label>
+                        <input type="text" id="apiToken" placeholder="Your API Token">
+                    </div>
+                </div>
+
+                <div class="section">
+                    <h3>Instance Methods</h3>
+                    <button class="btn" onclick="getSettings()">getSettings</button>
+                    <button class="btn" onclick="getStateInstance()">getStateInstance</button>
+                </div>
+
+                <div class="section">
+                    <h3>Send Message</h3>
+                    <div class="input-group">
+                        <label for="phoneNumber">Phone Number</label>
+                        <input type="text" id="phoneNumber" placeholder="79001234567">
+                    </div>
+                    <div class="input-group">
+                        <label for="messageText">Message</label>
+                        <textarea id="messageText" rows="3" placeholder="Hello World!"></textarea>
+                    </div>
+                    <button class="btn" onclick="sendMessage()">sendMessage</button>
+                </div>
+
+                <div class="section">
+                    <h3>Send File by URL</h3>
+                    <div class="input-group">
+                        <label for="phoneNumberFile">Phone Number</label>
+                        <input type="text" id="phoneNumberFile" placeholder="79001234567">
+                    </div>
+                    <div class="input-group">
+                        <label for="fileUrl">File URL</label>
+                        <input type="text" id="fileUrl" placeholder="https://example.com/image.png">
+                    </div>
+                    <button class="btn" onclick="sendFileByUrl()">sendFileByUrl</button>
+                </div>
+            </div>
+
+            <div class="response-panel">
+                <h3>Ответ:</h3>
+                <textarea id="response" readonly></textarea>
+            </div>
+        </div>
+
+        <footer>
+            <p>GREEN API © 2025</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
